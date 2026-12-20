@@ -137,4 +137,4 @@ else if (
   res.json({ reply })
 })
 
-export default app
+module.exports = app
